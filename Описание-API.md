@@ -3,9 +3,7 @@
 ## Общие
 1. Авторизация в системе
 
-`
-Session login(string username, string authdata);
-`
+    Session login(string username, string authdata);
 
 1. Смена пароля/других настроек
 
@@ -18,12 +16,12 @@ Session login(string username, string authdata);
 1. Встать в очередь на ресурс
 1. Запланировать лок ресурса ?
 
-`ResourceType {
+    ResourceType {
       ResourceType parent;
     }
- Resource {
+    Resource {
       string name; # required
       string description; # required
       Resource parent;
       ResourceType type; # required
-    }`
+    }
