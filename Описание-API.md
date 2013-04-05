@@ -2,7 +2,9 @@
 
 ## Общие
 1. Авторизация в системе
-   `Auth login(string username, string authdata);`
+
+`Auth login(string username, string authdata);`
+
 1. Смена пароля/других настроек
 
 ## Административные
