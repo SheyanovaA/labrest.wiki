@@ -14,3 +14,17 @@
 ## Пользовательские
 1. Взять/отдать ресурс
 1. Встать в очередь на ресурс
+1. Запланировать лок ресурса ?
+
+`
+ResourceType {
+  ResourceType parent;
+}
+
+Resource {
+  string name; // required
+  string description; // required
+  Resource parent;
+  ResourceType type; // required
+}
+`
