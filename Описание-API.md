@@ -3,7 +3,7 @@
 ## Общие
 1. Авторизация в системе
 
-`Auth login(string username, string authdata);`
+`Session login(string username, string authdata);`
 
 1. Смена пароля/других настроек
 
