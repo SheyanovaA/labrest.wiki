@@ -18,15 +18,12 @@ Session login(string username, string authdata);
 1. Встать в очередь на ресурс
 1. Запланировать лок ресурса ?
 
-`
-    ResourceType \{
-      ResourceType parent\;
-    \}
-
-    Resource \{
-      string name\; # required
-      string description\; # required
-      Resource parent\;
-      ResourceType type\; # required
-    \}
-`
+`ResourceType {
+      ResourceType parent;
+    }
+ Resource {
+      string name; # required
+      string description; # required
+      Resource parent;
+      ResourceType type; # required
+    }`
