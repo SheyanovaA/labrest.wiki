@@ -19,14 +19,14 @@ Session login(string username, string authdata);
 1. Запланировать лок ресурса ?
 
 `
-    ResourceType {
-      ResourceType parent;
-    }
+    ResourceType \{
+      ResourceType parent\;
+    \}
 
-    Resource {
-      string name; # required
-      string description; # required
-      Resource parent;
-      ResourceType type; # required
-    }
+    Resource \{
+      string name\; # required
+      string description\; # required
+      Resource parent\;
+      ResourceType type\; # required
+    \}
 `
