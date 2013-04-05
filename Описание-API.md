@@ -1,4 +1,4 @@
-# Какие функции должны предоставляться:
+### Какие функции должны предоставляться:
 
 ## Общие
 1. Авторизация в системе
@@ -16,18 +16,17 @@
 ## Пользовательские
 1. Взять/отдать ресурс
 1. Встать в очередь на ресурс
-1. Запланировать лок ресурса ?
+1. Запланировать лок ресурса?
 
-`
+-
+ 
     ResourceType {
-      ResourceType parent;
+        ResourceType parent;
     }
-`
-`
+    
     Resource {
-      string name; # required
-      string description; # required
-      Resource parent;
-      ResourceType type; # required
+        string name; // required
+        string description; // required
+        Resource parent;
+        ResourceType type; // required
     }
-`
